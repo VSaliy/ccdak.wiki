@@ -1,0 +1,7 @@
+• Illustrate how consumer groups and partitions provide scalability and fault tolerance
+• Tune consumers to avoid excessive rebalances
+• Explain the difference between “range” and “round robin” partition assignment strategies
+• Create a custom `consumer.properties` file
+• Use the Consumer API to manage offsets
+• Tune fetch requests
+• Create a consumer with Confluent REST Proxy
